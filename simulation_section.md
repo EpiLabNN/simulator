@@ -26,7 +26,7 @@ The following examples use the starter 70% reporting setting. We selected seed 5
 
 **Figure.** Bars show new infections, dots show the cases reported, and the dashed curve shows expected reports at the known β. Each panel uses its own vertical scale. At β = 0.09, the only new infection occurred on day 2 and went unreported. By the end of day 17, nobody was infected. At β = 0.42, daily reports reached 1,054 by day 21.
 
-In a separate run, the team's dataset generator produced 5,000 outbreaks using seed 3346. Saving and reloading preserved all 21 daily counts, β labels, outbreak IDs and splits. There were 3,500 training, 750 validation and 750 test outbreaks. Across the full dataset, **554 outbreaks had at most 20 total reports**, including **1 with zero reports**. All were retained. As a check of the baseline interface, fitting the smooth curves recovered their three input β values to within 0.000001 per day. Fitting the all-zero observation returned the lower bound of 0.08.
+In a separate run, the team's dataset generator produced 5,000 outbreaks using seed 3346. Saving and reloading preserved all 21 daily counts, β labels, outbreak IDs and splits. There were 3,500 training, 750 validation and 750 test outbreaks. Across the full dataset, **557 outbreaks had at most 20 total reports**, including **1 with zero reports**. All were retained. As a check of the baseline interface, fitting the smooth curves recovered their three input β values to within 0.000001 per day. Fitting the all-zero observation returned the lower bound of 0.08.
 
 ## Limitations
 
